@@ -1,1 +1,2 @@
-﻿Console.Write("Hi guys!");
+﻿Console.WriteLine("Hi All!");
+Console.Write("Hi guys!");
